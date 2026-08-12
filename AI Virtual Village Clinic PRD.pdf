@@ -1,0 +1,104 @@
+0 AI Virtual Village Clinic
+
+ Tech Stack
+
+* React + Vite
+* Tailwind CSS
+* Supabase
+* Supabase Auth
+* Supabase Database & Storage
+
+ Users
+
+ Health Worker
+
+* Register patients
+* Add symptoms and medical history
+* Enter vitals
+* Get AI summary
+* Request doctor consultation
+
+Doctor
+
+* View assigned patients
+* Review AI summary
+* Add medical notes
+* Approve or modify recommendations
+* Refer patients to hospital
+
+Admin Panel
+
+The Admin Panel should be simple and easy to use.
+
+**Admin Dashboard:**
+
+* Total Patients
+* Total Doctors
+* Total Health Workers
+* Today's Appointments
+* Emergency Cases
+* AI Token Usage
+
+**Admin Features:**
+
+* Manage Doctors
+* Manage Health Workers
+* Manage Patients
+* Manage Health Centres
+* View Appointments
+* Manage First-Aid Protocols
+* Monitor AI Token Usage
+* Set AI Usage Limits
+
+ Admin Sidebar
+
+* Dashboard
+* Patients
+* Doctors
+* Health Workers
+* Appointments
+* Emergency Cases
+* AI Usage
+* Settings
+
+ Main Features
+
+* Patient registration
+* Symptoms and medical history
+* Temperature, BP, Pulse, SpO2
+* AI patient summary
+* Emergency alerts
+* Basic first-aid guidance
+* Doctor consultation
+* Appointment and queue management
+* Admin panel
+* AI token usage limits
+
+ Main Flow
+
+Register Patient → Add Symptoms & Vitals → Emergency Check → AI Summary → Doctor Review / First Aid → Complete or Refer**
+
+Future Features
+
+* Multilingual support
+* Speech-to-text and text-to-speech
+* Video consultation
+* Medical report OCR
+* AI image analysis
+* Medicine safety checks
+* Hospital referral
+* SMS/WhatsApp notifications
+* Offline mode
+* Medical device integration
+
+Final Instruction
+
+Build a clean and simple **React + Vite + Tailwind CSS + Supabase** application.
+
+Include three panels:
+
+1Health Worker Panel
+2.Doctor Panel
+3.Admin Panel
+
+Use Supabase for authentication, database, storage, and role-based access. Keep the UI easy, responsive, and beginner-friendly. AI should provide preliminary summaries only, while qualified doctors make final medical decisions.
